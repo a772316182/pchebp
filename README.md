@@ -1,6 +1,7 @@
 # PchebP
 
-> Official Code of 'PCHEBP: Plug-and-Play Imperceptible Perturbation Purifier on 3D Point Cloud Classifiers'
+> Official Code of paper 'PCHEBP: Plug-and-Play Imperceptible Perturbation Purifier on 3D Point Cloud Classifiers'
+> The full paper will be available soon
 
 ## 💾 Installation
 
